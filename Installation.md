@@ -11,11 +11,11 @@
 	- Choose a concise name for the project
 	- Set the organisation to `Williams Commerce`
 	- Set the region to `European Union`
-2. Choose `Willie` as the upstream
+2. Choose `Fred` as the upstream
 3. Once complete, visit the dashboard, hit `Visit development site` and install Wordpress
 	- Set username to `dp_admin`, and email to `dp_admin@un.titled.co.uk`, ensure a [secure password](https://passwordsgenerator.net/) is used
 	- Make sure the credentials are saved to [TClients](http://tclients.wclprod.com/)
-4. Once installed, navigate to `/wp-admin/options-general.php?page=wpcfm` and select `Pull` to the `Willie` bundle
+4. Once installed, navigate to `/wp-admin/options-general.php?page=wpcfm` and select `Pull` to the `Fred` bundle
 5. Then navigate to `/wp-admin/themes.php` and activate `Pippip` theme
 6. Finally navigate to `/wp-admin/edit.php?post_type=acf-field-group&post_status=sync` and sync all custom fields
 7. Create a backup in the Pantheon dashboard (you can leave this running whilst you continue the next steps)

@@ -1,7 +1,7 @@
-# Willie Upstream
+# Fred Upstream
 * [Home](Home)
 * [Installation](Installation)
-* [Updating Willie](Updating-Willie)
+* [Updating Fred](Updating-Fred)
 
 ## Info
 * [Content Toolkit](Content-toolkit)
